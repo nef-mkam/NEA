@@ -3,6 +3,8 @@ import os
 import sqlite3
 
 db_path = "timetable.db"
+readable_headers = {"timetable", "in", "out"}
+header_found = False
 
 routes = [
     {
@@ -19,7 +21,6 @@ routes = [
     }
 ]
 
-readable_headers = {"timetable", "in", "out"}
 def database_settup(cursor):
     cursor.executescript("""
     CREATE TABLE IF NOT EXISTS line_information (
@@ -41,7 +42,11 @@ def valid_headers(row):
     for header in row[1:]:
         value = header.strip().lower()
         if value in readable_headers:
-            return True
-    return False
+            header_found = True
+    header_found = False
 
-
+def timetable_calculation():
+    in_times = []
+    out_times = []
+    timetabledata = []
+    while header_found == True:
