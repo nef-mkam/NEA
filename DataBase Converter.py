@@ -13,59 +13,59 @@ cell_row = 0
 selected_route = ""
 available_route = ["6","8","10","21","27","28","29","53","54","56","78","82","701","Q3","X1","X15","X21","X32","44","X12","1","11","22","30","62","E2","X24"]
 
-Timetable_6_Newcastle = " Timetable - Newcastle .csv"
-Timetable_8_Stanley = " Timetable - Newcastle .csv"
-Timetable_10_Newcastle = " Timetable - Newcastle .csv"
-Timetable_21_Newcastle = " Timetable - Newcastle .csv"
-Timetable_27_Newcastle = " Timetable - Newcastle .csv"
-Timetable_28_Newcastle = " Timetable - Newcastle .csv"
-Timetable_29_Newcastle = " Timetable - Newcastle .csv"
-Timetable_53_Newcastle = " Timetable - Newcastle .csv"
-Timetable_54_Newcastle = " Timetable - Newcastle .csv"
-Timetable_56_Newcastle = " Timetable - Newcastle .csv"
-Timetable_78_Consett = " Timetable - Newcastle .csv"
-Timetable_82_Queen_Elizabeth_Hospital = " Timetable - Newcastle .csv"
-Timetable_701_Clanny_House = " Timetable - Newcastle .csv"
-Timetable_Q3_Wallsend = " Timetable - Newcastle .csv"
-Timetable_X1_Newcastle = " Timetable - Newcastle .csv"
-Timetable_X15_Durham = " Timetable - Newcastle .csv"
-Timetable_X21_Newcastle = " Timetable - Newcastle .csv"
-Timetable_X32_Newcastle = " Timetable - Newcastle .csv"
-Timetable_44_Newcastle = " Timetable - Newcastle .csv"
-Timetable_X12_Newcastle = " Timetable - Newcastle .csv"
-Timetable_1_Slatyford = " Timetable - Newcastle .csv"
-Timetable_11_Chapel_House = " Timetable - Newcastle .csv"
-Timetable_22_Throckley = " Timetable - Newcastle .csv"
-Timetable_30_Fenham = " Timetable - Newcastle .csv"
-Timetable_62_Throckley = " Timetable - Newcastle .csv"
-Timetable_E2_South_Shields = " Timetable - Newcastle .csv"
-Timetable_X24_Newcastle = " Timetable - Newcastle .csv"
- = " Timetable - Newcastle .csv"
-Timetable_6_Lanchester = " Timetable - Newcastle .csv"
-Timetable_8_Sunderland = " Timetable - Newcastle .csv"
-Timetable_10_Hexham = " Timetable - Newcastle .csv"
-Timetable_21_Brandon = " Timetable - Newcastle .csv"
-Timetable_27_South_Shields = " Timetable - Newcastle .csv"
-Timetable_28_Chester-le-Street = " Timetable - Newcastle .csv"
-Timetable_29_Chester-le-Street = " Timetable - Newcastle .csv"
-Timetable_56_Sunderland = " Timetable - Newcastle .csv"
-Timetable_78_Sunderland = " Timetable - Newcastle .csv"
-Timetable_82_Waterview_Park = " Timetable - Newcastle .csv"
-Timetable_701_St_Peters_Campus = " Timetable - Newcastle .csv"
-Timetable_Q3_Brunton_Park = " Timetable - Newcastle .csv"
-Timetable_X1_Peterlee = " Timetable - Newcastle .csv"
-Timetable_X15_Consett = " Timetable - Newcastle .csv"
-Timetable_X21_West_Auckland = " Timetable - Newcastle .csv"
-Timetable_X32_Consett = " Timetable - Newcastle .csv"
-Timetable_44_Dinnington = " Timetable - Newcastle .csv"
-Timetable_X12_Middlesbrough = " Timetable - Newcastle .csv"
-Timetable_1_Buddle_Road = " Timetable - Newcastle .csv"
-Timetable_11_West_Denton = " Timetable - Newcastle .csv"
-Timetable_22_Cobalt_Business_Park = " Timetable - Newcastle .csv"
-Timetable_30_Montagu_Estate = " Timetable - Newcastle .csv"
-Timetable_62_Killingworth = " Timetable - Newcastle .csv"
-Timetable_E2_Sunderland = " Timetable - Newcastle .csv"
-Timetable_X24_Sunderland = " Timetable - Newcastle .csv"
+Timetable_6_Newcastle = "6 Timetable - Newcastle.csv"
+Timetable_8_Stanley = "8 Timetable - Newcastle.csv"
+Timetable_10_Newcastle = "10 Timetable - Newcastle.csv"
+Timetable_21_Newcastle = "21 Timetable - Newcastle.csv"
+Timetable_27_Newcastle = "27 Timetable - Newcastle.csv"
+Timetable_28_Newcastle = "28 Timetable - Newcastle.csv"
+Timetable_29_Newcastle = "29 Timetable - Newcastle.csv"
+Timetable_53_Newcastle = "53 Timetable - Newcastle.csv"
+Timetable_54_Newcastle = "54 Timetable - Newcastle.csv"
+Timetable_56_Newcastle = "56 Timetable - Newcastle.csv"
+Timetable_78_Consett = "78 Timetable - Newcastle.csv"
+Timetable_82_Queen_Elizabeth_Hospital = "82 Timetable - Newcastle.csv"
+Timetable_701_Clanny_House = "701 Timetable - Newcastle.csv"
+Timetable_Q3_Wallsend = "Q3 Timetable - Newcastle.csv"
+Timetable_X1_Newcastle = "X1 Timetable - Newcastle.csv"
+Timetable_X15_Durham = "X15 Timetable - Newcastle.csv"
+Timetable_X21_Newcastle = "X21 Timetable - Newcastle.csv"
+Timetable_X32_Newcastle = "X32 Timetable - Newcastle.csv"
+Timetable_44_Newcastle = "44 Timetable - Newcastle.csv"
+Timetable_X12_Newcastle = "X12 Timetable - Newcastle.csv"
+Timetable_1_Slatyford = "1 Timetable - Newcastle.csv"
+Timetable_11_Chapel_House = "11 Timetable - Newcastle.csv"
+Timetable_22_Throckley = "22 Timetable - Newcastle.csv"
+Timetable_30_Fenham = "30 Timetable - Newcastle .csv"
+Timetable_62_Throckley = "62 Timetable - Newcastle.csv"
+Timetable_E2_South_Shields = "E2 Timetable - Newcastle.csv"
+Timetable_X24_Newcastle = "X24 Timetable - Newcastle.csv"
+
+Timetable_6_Lanchester = "6 Timetable - Newcastle.csv"
+Timetable_8_Sunderland = "8 Timetable - Newcastle.csv"
+Timetable_10_Hexham = "10 Timetable - Newcastle.csv"
+Timetable_21_Brandon = "21 Timetable - Newcastle.csv"
+Timetable_27_South_Shields = "27 Timetable - Newcastle.csv"
+Timetable_28_Chester_le_Street = "28 Timetable - Newcastle.csv"
+Timetable_29_Chester_le_Street = "29 Timetable - Newcastle.csv"
+Timetable_56_Sunderland = "56 Timetable - Newcastle.csv"
+Timetable_78_Sunderland = "78 Timetable - Newcastle.csv"
+Timetable_82_Waterview_Park = "82 Timetable - Newcastle.csv"
+Timetable_701_St_Peters_Campus = "701 Timetable - Newcastle.csv"
+Timetable_Q3_Brunton_Park = "Q3 Timetable - Newcastle.csv"
+Timetable_X1_Peterlee = "X1 Timetable - Newcastle.csv"
+Timetable_X15_Consett = "X15 Timetable - Newcastle.csv"
+Timetable_X21_West_Auckland = "X21 Timetable - Newcastle.csv"
+Timetable_X32_Consett = "X32 Timetable - Newcastle.csv"
+Timetable_44_Dinnington = "44 Timetable - Newcastle.csv"
+Timetable_X12_Middlesbrough = "X12 Timetable - Newcastle.csv"
+Timetable_1_Buddle_Road = "1 Timetable - Newcastle.csv"
+Timetable_11_West_Denton = "11 Timetable - Newcastle.csv"
+Timetable_22_Cobalt_Business_Park = "22 Timetable - Newcastle.csv"
+Timetable_30_Montagu_Estate = "30 Timetable - Newcastle.csv"
+Timetable_62_Killingworth = "62 Timetable - Newcastle.csv"
+Timetable_E2_Sunderland = "E2 Timetable - Newcastle.csv"
+Timetable_X24_Sunderland = "X24 Timetable - Newcastle.csv"
 
 routes = [
     {
@@ -112,10 +112,6 @@ def stop_implementation():
     while stops_found == False:
 
 
-
-
-
-
 def valid_headers(row):
     for header in row[1:]:
         for
@@ -144,13 +140,13 @@ def timetable_calculation():
 
 selected_route = input("Enter the route you want to modify")
 direction = input("Where does this bus usually terminate on the longest journey")
-x = 0
 
 def valid_route():
+    x = 0
     while route_found == False:
         if selected_route == available_route[x]:
             with open(selected_route + " Timetable - " + direction + ".csv") as active_route:
-
+                active_route_list = list(csv.reader(active_route))
         else:
             x += 1
 
