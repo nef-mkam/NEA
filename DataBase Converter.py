@@ -106,7 +106,7 @@ def database_settup(cursor):
         );
         """)
 
-def stop_implementation():
+def stop_implementation(stops_found):
     with open(selected_route) as stop_information:
     row = 2
     while stops_found == False:
@@ -114,12 +114,12 @@ def stop_implementation():
 
 def valid_headers(row):
     for header in row[1:]:
-        for
-            value = header.strip().lower()
+        value = header.strip().lower()
             if value in readable_headers:
                 return True
                 cell_row = header
-        return False
+            else:
+                return False
         timetable_calculation()
 
 #def timetable_calculation():
@@ -130,6 +130,7 @@ def valid_headers(row):
 #        print("False")
 
 valid_headers(cell_row)
+
 def timetable_calculation():
     timetable_comparison = []
     in_times = []
@@ -141,7 +142,7 @@ def timetable_calculation():
 selected_route = input("Enter the route you want to modify")
 direction = input("Where does this bus usually terminate on the longest journey")
 
-def valid_route():
+def valid_route(selected_route, route_found):
     x = 0
     while route_found == False:
         if selected_route == available_route[x]:
@@ -150,3 +151,7 @@ def valid_route():
         else:
             x += 1
 
+def initial_inputs():
+    selected_route = input("Enter the route you want to modify")
+    direction = input("Where does this bus usually terminate on the longest journey")
+    return selected_route, direction
