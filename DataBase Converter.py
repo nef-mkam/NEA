@@ -10,13 +10,12 @@ header_found = False
 timings = False
 stops_found = False
 cell_row = 0
-selected_route = ""
 available_route = ["6","8","10","21","27","28","29","53","54","56","78","82","701","Q3","X1","X15","X21","X32","44","X12","1","11","22","30","62","E2","X24"]
 
 Timetable_6_Newcastle = "6 Timetable - Newcastle.csv"
 Timetable_8_Stanley = "8 Timetable - Newcastle.csv"
 Timetable_10_Newcastle = "10 Timetable - Newcastle.csv"
-Timetable_21_Newcastle = "21 Timetable - Newcastle.csv"
+Timetable_21_Newcastle = "21 Timetable - Newcastle Weekdays.csv"
 Timetable_27_Newcastle = "27 Timetable - Newcastle.csv"
 Timetable_28_Newcastle = "28 Timetable - Newcastle.csv"
 Timetable_29_Newcastle = "29 Timetable - Newcastle.csv"
@@ -88,7 +87,7 @@ with open("21 TimeTable - Newcastle Weekdays.csv") as timetable_21:
 with open("78 Timetable - Consett.csv") as timetable_78:
     timetable_78_list = list(csv.reader(timetable_78))
 
-def database_settup(cursor):
+def database_setup(cursor):
     cursor.executescript("""
         CREATE TABLE IF NOT EXISTS line_information (
             line_no TEXT PRIMARY KEY,
@@ -106,11 +105,25 @@ def database_settup(cursor):
         );
         """)
 
-def stop_implementation(stops_found):
-    with open(selected_route) as stop_information:
-    row = 2
-    while stops_found == False:
+def initial_input():
+    selected_route = input("Enter the route you want to modify")
+    while selected_route != available_route:
+        selected_route = input("Enter the route you want to modify")
+        direction = input("Where does this bus usually terminate on the longest journey")
+        return selected_route, direction
 
+
+def valid_route(selected_route, route_found):
+    x = 0
+    route_found = False
+
+
+    while route_found == False:
+        if selected_route == available_route[x]:
+            with open(selected_route + " Timetable - " + direction + ".csv") as active_route:
+                active_route_list = list(csv.reader(active_route))
+        else:
+            x += 1
 
 def valid_headers(row):
     for header in row[1:]:
@@ -139,19 +152,7 @@ def timetable_calculation():
     while header_found == True:
         timetable_comparison + 1 =
 
-selected_route = input("Enter the route you want to modify")
-direction = input("Where does this bus usually terminate on the longest journey")
-
-def valid_route(selected_route, route_found):
-    x = 0
-    while route_found == False:
-        if selected_route == available_route[x]:
-            with open(selected_route + " Timetable - " + direction + ".csv") as active_route:
-                active_route_list = list(csv.reader(active_route))
-        else:
-            x += 1
-
-def initial_inputs():
-    selected_route = input("Enter the route you want to modify")
-    direction = input("Where does this bus usually terminate on the longest journey")
-    return selected_route, direction
+def stop_implementation(stops_found):
+    with open(selected_route) as stop_information:
+        row = 2
+    while stops_found == False:
